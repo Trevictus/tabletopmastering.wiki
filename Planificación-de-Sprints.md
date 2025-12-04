@@ -1,0 +1,6 @@
+| Sprint | Fechas | Objetivos del Equipo | Entregables Esperados |
+| :--- | :--- | :--- | :--- |
+| **Sprint 1** | **31 Oct - 06 Nov** | **Configuración, Diseño y Planificación** | • Configuración entorno (Node, Mongo, Git).<br>• Servidor Express básico y esquemas BD iniciales.<br>• Wireframes, Mockups y Guía de Estilos UI.<br>• Definición del Product Backlog y Tablero Kanban. |
+| **Sprint 2** | **07 Nov - 13 Nov** | **Autenticación y Gestión de Juegos** | • API de Autenticación (JWT, bcrypt) y Modelo User.<br>• CRUD de Juegos y validaciones Backend.<br>• Configuración React (Vite, Router) y Componentes UI base.<br>• Vistas de Login y Registro (Frontend). |
+| **Sprint 3** | **14 Nov - 20 Nov** | **Lógica de Negocio e Integración** | • API de Partidas (Matches) y Grupos.<br>• Lógica de Ranking y servicio de API externa (BGG).<br>• Integración Auth en Frontend (Context, Axios).<br>• Vistas de Listado de Juegos y Gestión de Grupos. |
+| **Sprint 4** | **21 Nov - 27 Nov** | **Cierre, Testing y Despliegue** | • Vistas finales: Calendario, Ranking, Perfil e Historial.<br>• Testing (E2E, Seguridad) y Optimización Mongo.<br>• Dockerización (Backend/DB) y Despliegue (Front/Back).<br>• Documentación final y Video Demo. |
