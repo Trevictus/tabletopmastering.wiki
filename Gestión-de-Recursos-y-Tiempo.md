@@ -1,6 +1,6 @@
 ## 1. Roles por Sprint
 
-| Sprint   | Aranaaa / Aranaaa00 | Juanfu224         | Trevictus      |
+| Sprint   | Aranaaa00 | Juanfu224         | Trevictus      |
 |----------|---------------------|-------------------|----------------|
 | Sprint 1 | Developer           | Scrum Master      | Designer       |
 | Sprint 2 | Developer           | Scrum Master      | Designer       |
