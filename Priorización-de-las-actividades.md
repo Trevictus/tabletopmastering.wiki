@@ -1,4 +1,4 @@
-# 3Priorización de Actividades
+# Priorización de Actividades
 
 Este documento detalla la metodología utilizada por el equipo para organizar el Product Backlog, definir dependencias y establecer un sistema de prioridades claro para la ejecución de los Sprints, cumpliendo con los criterios de evaluación del proyecto.
 
