@@ -16,6 +16,8 @@ Este proyecto ha sido desarrollado por un equipo multidisciplinar siguiendo meto
 - Presupuesto, financiación y análisis económico
 - Cumplimiento legal y accesibilidad
 - Documentación técnica y de usuario
+- Lecciones aprendidas durante el desarrollo
+- Propuestas y mejoras futuras para el proyecto
 
 ## Guía de navegación
 
