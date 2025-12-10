@@ -1,4 +1,4 @@
-# 🏠 Bienvenido a Tabletop Mastering
+# Bienvenido a Tabletop Mastering
 
 ## Presentación del Proyecto
 
