@@ -153,7 +153,7 @@ La planificación del proyecto se ha estructurado en sprints semanales, cada uno
 | Añadir páginas legales y gestión de cookies| Aranaaa00   | Crear páginas de políticas de privacidad, términos de uso, cookies, etc.    | 5     | 4         | Done   | 6      | Dec 6, 2025   | Dec 12, 2025  |
 | Optimización de rendimiento frontend      | Juanfu224    | Mejorar tiempos de carga y eficiencia de recursos                           | 3     | 5         | Done   | 6      | Dec 6, 2025   | Dec 12, 2025  |
 | Revisión de bugs en vista secundaria      | Trevictus    | Localizar fallos finales en la navegación de la web                         | 3     | 1         | Done   | 6      | Dec 6, 2025   | Dec 12, 2025  |
-| Documentación de criterios                | Trevictus    | Documentación de los criterios 1a, 1b, 2c, 2f y 2g                          | 1     | 7         | Done   | 6      | Dec 6, 2025   | Dec 12, 2025  |
+| Documentación de criterios                | Trevictus    | Documentación de los criterios 1a, 1b, 2c, 2f y 2g                          | 7     | 1         | Done   | 6      | Dec 6, 2025   | Dec 12, 2025  |
 | Revisión y mejora de documentación        | Trevictus    | Revisión de los criterios 1a, 1b, 2c, 2f y 2g para su mejora                | 2     | 2         | Done   | 6      | Dec 6, 2025   | Dec 12, 2025  |
 | Validar enlaces y referencias internas    | Juanfu224    | Comprobar que todos los enlaces y referencias internas de la documentación funcionan | 4     | 4         | Done   | 6      | Dec 6, 2025   | Dec 12, 2025  |
 | Crear guía de instalación y despliegue    | Juanfu224    | Elaborar una guía detallada para la instalación y despliegue del proyecto   | 4     | 4         | Done   | 6      | Dec 6, 2025   | Dec 12, 2025  |
